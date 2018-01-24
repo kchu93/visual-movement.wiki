@@ -15,7 +15,7 @@
 ## **Collection**
 
 * CollectionIndexContainer (shows all collection)
-* * Route: /#/collection
+Route: /#/collection
 * * State: posts, users
 * * Components: CollectionIndexItem
 * * * State: posts[:id], users[:id], ui
