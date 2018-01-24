@@ -2,3 +2,8 @@ Visual Movement, a clone of VSCO, is a social media platform for artists to shar
 
 
 [MVP List](https://github.com/kevinchu676/visual-movement/wiki/MVP-List)
+[Database Schema](https://github.com/kevinchu676/visual-movement/wiki/Database-Schema)
+[Routes](https://github.com/kevinchu676/visual-movement/wiki/Routes)
+[Sample State](https://github.com/kevinchu676/visual-movement/wiki/Sample-State)
+[Component Hierarchy](https://github.com/kevinchu676/visual-movement/wiki/Component-Hierarchy)
+[Wireframes](https://github.com/kevinchu676/visual-movement/wiki/Wireframes)
