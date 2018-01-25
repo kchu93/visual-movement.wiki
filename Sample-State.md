@@ -1,4 +1,5 @@
-  entities: {  
+```js  
+entities: {  
     images: {  
       1: {  
         id: 1,  
@@ -54,3 +55,4 @@
     }
   }
 }
+```
