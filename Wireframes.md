@@ -4,22 +4,22 @@
 
 
 # Session Form (Sign Up) 
-![](https://imgur.com/oD0Bvxs)
+![Session Form](https://github.com/kevinchu676/visual-movement/blob/master/app/assets/images/wireframes/SessionForm.jpg)
 
 
 
 # Login Form (Sign In)
-![](https://imgur.com/Rop07NJ)
+![Login Form](https://github.com/kevinchu676/visual-movement/blob/master/app/assets/images/wireframes/LoginForm.jpg)
 
 
 
 # Explore Page
-![](https://imgur.com/HILRa3z)
+![Explore Page](https://github.com/kevinchu676/visual-movement/blob/master/app/assets/images/wireframes/ExplorePage.jpg)
 
 
 
 # Profile Page
-![](https://imgur.com/0jSaVvs)
+![Profile Page](https://github.com/kevinchu676/visual-movement/blob/master/app/assets/images/wireframes/ProfilePage.jpg)
 
 
 
