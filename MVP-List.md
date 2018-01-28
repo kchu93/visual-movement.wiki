@@ -8,22 +8,21 @@ Welcome to Visual Movement!
 
 **4. Images**
 
-Users can create posts (add images, journal posts)
-Adequate styling
-Smooth, bug-free navigation
+Users can create posts (add images)
+Styling / layout 
+Smooth navigation
 Adequate and appropriate seeds to demonstrate the feature
 
 **5. Likes / follow**
 
 Users can 'like' other images / posts as well as follow other accounts
-Adequate styling**
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
 **6. Feed and Explore**
 
 Users have individual feeds based off who they follow 
-Adequate styling
+Clean and simple styling that has white space
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
 
