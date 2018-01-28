@@ -53,3 +53,37 @@
 | Created_at| t.datetime | not null |
 | Updated_at| t.datetime | not null |
 
+
+
+***
+
+# **BONUS**
+
+***
+
+
+Location (to Image schema)
+***
+
+| Column Name | Data Type | Details
+| --- | --- | --- |
+| ID | t.integer | not null, primary key |
+| location_url | t.string | not null |
+| Created_at| t.datetime | not null |
+| Updated_at| t.datetime | not null |
+
+Journal
+***
+
+| Column Name | Data Type | Details
+| --- | --- | --- |
+| ID | t.integer | not null, primary key |
+| Title | t.string | not null |
+| Body | t.string | not null |
+| image_id | t.integer | not null |
+| Created_at| t.datetime | not null |
+| Updated_at| t.datetime | not null |
+
+
+
+
