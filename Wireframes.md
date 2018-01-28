@@ -1,5 +1,5 @@
 # Home Page 
-![Home Page](https://imgbb.com/)
+![Home Page](https://github.com/kevinchu676/visual-movement/blob/master/app/assets/images/wireframes/HomePage.jpg)
 
 
 
