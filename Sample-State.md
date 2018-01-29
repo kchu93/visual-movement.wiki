@@ -41,6 +41,24 @@ entities: {
       }
     }
   },
+    Followers: {
+      1: {
+        id: 1,
+        follower_username: "test1",
+        img_url: "https://imageproxy.viewbook.com/85180/664b463ea0a8641b3d9b21e870eea8ed_hd.jpg?fit=max&w=640&h=640"
+      }
+      16: {
+        id: 16,
+        follower_username: "test2",
+        img_url: "https://imageproxy.viewbook.com/05d917244d3a9dcfd1808b7da7269574_hd.jpg?fit=max&w=640&h=640"
+      },
+      25: {
+        id: 25,
+        follower_username: "test3",
+        img_url: "https://imageproxy.viewbook.com/401381087b5a9951f01974ab7ab45eec_hd.jpg?fit=max&w=640&h=640"
+      }
+    }
+  },
   ui: {
     loading: true/false
   },
