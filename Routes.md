@@ -47,28 +47,28 @@ users
 # Likes
 ***
 
-* GET `/api/likes` - image index page
+* GET `/api/likes` - likes index page
 
-* GET `/api/likes/:likeId` - image show page
+* GET `/api/likes/:likeId` - like show page
 
-* POST `/api/likes/` - create image
+* POST `/api/likes/` - create like
 
-* PATCH `/api/likes/:likeId` - tentative - image edit page
+* PATCH `/api/likes/:likeId` - edit Like
 
-* DELETE `/api/likes/:likeId` - remove image
+* DELETE `/api/likes/:likeId` - delete like
 
 
 # Follows
 ***
 
-* GET `/api/follows` - image index page
+* GET `/api/follows` - follows index page
 
-* GET `/api/follows/:followId` - image show page
+* GET `/api/follows/:followId` - follow show page
 
-* POST `/api/follows/` - create image
+* POST `/api/follows/` - create follow
 
-* PATCH `/api/follows/:followId` - tentative - image edit page
+* PATCH `/api/follows/:followId` - follow edit
 
-* DELETE `/api/likes/:likeId` - remove image
+* DELETE `/api/likes/:likeId` - delete follow
 
 
