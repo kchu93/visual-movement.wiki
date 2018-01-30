@@ -13,15 +13,14 @@ Styling / layout
 Smooth navigation
 Adequate and appropriate seeds to demonstrate the feature
 
-**5. Likes / follow**
+**5. Follow**
+Users can "Follow" other users / have users follow them
+Smooth, bug-free navigation, with unique [follower_id, following_id]
 
-Users can 'like' other images / posts as well as follow other accounts
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
-
-**6. Feed and Explore**
+**6. Likes and Feed**
 
 Users have individual feeds based off who they follow 
+Users can 'like' other images / posts as well as follow other accounts
 Clean and simple styling that has white space
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
