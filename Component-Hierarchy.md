@@ -12,6 +12,11 @@
     * SessionButtonsContainer + SessionButtons (state: session)
 
 
+## **HomePage**
+* Components:
+    * HomePageContainer + HomePage (state: HomePage)
+
+
 ## **Collection**
 
 * CollectionIndexContainer (shows all collection)
