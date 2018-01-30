@@ -54,9 +54,9 @@
     * Route: /#/
     * State: ui
     * Components:
-     * UserSearchIndexItem
-     * State: none 
-
+         * UserSearchIndexItem
+         * State: none 
+  
 
 
 
