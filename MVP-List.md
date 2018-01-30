@@ -6,40 +6,45 @@ Welcome to Visual Movement!
 
 **3. Hosting on Heroku(0.5 days)**
 
+
 **4. Images(2 days)**
 
-Users can create posts (add images)
+* Users can create posts (add images)
 
-Styling / layout 
+* Adequate Styling
 
-Smooth navigation
+* Smooth navigation
 
-Adequate and appropriate seeds to demonstrate the feature
+* Adequate and appropriate seeds to demonstrate the feature
 
 **5. Follow (1 day)**
 
-Users can "Follow" other users / have users follow them
+* Users can "Follow" other users / have users follow them
 
-Smooth, bug-free navigation, with unique [follower_id, following_id]
+* Adequate Styling
+
+* Smooth, bug-free navigation, with unique [follower_id, following_id]
 
 **6. Likes and Feed(2 days)**
 
-Users have individual feeds based off who they follow 
+* Users have individual feeds based off who they follow 
 
-Users can 'like' other images / posts as well as follow other accounts
+* Users can 'like' other images / posts as well as follow other accounts
 
-Clean and simple styling that has white space
+* Clean and simple styling that has white space
 
-Smooth, bug-free navigation
+* Smooth, bug-free navigation
 
-Adequate and appropriate seeds to demonstrate the feature
+* Adequate Styling
+
+* Adequate and appropriate seeds to demonstrate the feature
 
 **7. Search Users(1 day)**
 
-Users search for other users through profile name
+* Users search for other users through profile name
 
-Adequate styling
+* Adequate styling
 
-Smooth, bug-free navigation
+* Smooth, bug-free navigation
 
-Adequate and appropriate seeds to demonstrate the feature
+* Adequate and appropriate seeds to demonstrate the feature
