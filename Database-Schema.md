@@ -54,7 +54,7 @@ author_id points to which author liked an image
 
 | Column Name | Data Type | Details
 | --- | --- | --- |
-| ID | t.integer | not null, primary key |
+| id | t.integer | not null, primary key |
 | follower_id | t.integer | not null, unique: true |
 | followed_id | t.integer | not null, unique: true|
 | created_at| t.datetime | not null |
