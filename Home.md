@@ -1,7 +1,5 @@
 # **Visual Movement**
 
-***
-
 Visual Movement, a clone of VSCO, is a social media platform for artists to share images and journal posts that empower their creative expression. 
 
 
