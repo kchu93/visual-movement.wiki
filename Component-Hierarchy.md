@@ -18,15 +18,15 @@
     * Route: /#/collection
     * State: posts, users
     * Components: CollectionIndexItem
-     * State: posts[:id], users[:id], ui
+        * State: posts[:id], users[:id], ui
 
 
 * ProfileIndexContainer (shows individual user collection)
     * Route: /#/users/:userId
     * State: posts, users
     * Components: 
-     * CollectionIndexItem
-     * State: posts[:id], users[:id], ui
+        * CollectionIndexItem
+        * State: posts[:id], users[:id], ui
 
 
 * ImageShowContainer (shows individual image full size)
