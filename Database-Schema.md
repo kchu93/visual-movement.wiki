@@ -12,6 +12,9 @@
 | Created_at| t.datetime | not null |
 | Updated_at| t.datetime | not null |
 
+has_many images
+has_many followers
+has_many followed
 
 ## Images
 
@@ -27,6 +30,8 @@
 | Created_at| t.datetime | not null |
 | Updated_at| t.datetime | not null |
 
+author_id belongs to user
+has_many likes
 
 ## Likes
 
@@ -40,6 +45,8 @@
 | Created_at| t.datetime | not null |
 | Updated_at| t.datetime | not null |
 
+image_id points to image
+author_id points to which author liked an image
 
 ## Follows
 
@@ -48,11 +55,13 @@
 | Column Name | Data Type | Details
 | --- | --- | --- |
 | ID | t.integer | not null, primary key |
-| Follower_id | t.integer | not null |
-| Followed_id | t.integer | not null|
+| Follower_id | t.integer | not null, unique: true |
+| Followed_id | t.integer | not null, unique: true|
 | Created_at| t.datetime | not null |
 | Updated_at| t.datetime | not null |
 
+Follower_id points to user
+Followed_id points to user
 
 
 ***
